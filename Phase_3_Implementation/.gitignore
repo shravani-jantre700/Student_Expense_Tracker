@@ -1,0 +1,16 @@
+Object files
+
+*.o
+
+Compiled application
+
+expense_tracker
+
+Google Test executable
+
+tests/test_runner
+
+Temporary files
+
+*.tmp
+*.log
