@@ -1,0 +1,18 @@
+# Object files
+*.o
+
+# Dependency files
+*.d
+
+# Compiled application
+Phase_3_Implementation/expense_tracker
+
+# Google Test executable
+Phase_3_Implementation/tests/test_runner
+
+# Temporary and log files
+*.tmp
+*.log
+
+# LibreOffice temporary lock files
+.~lock.*#
