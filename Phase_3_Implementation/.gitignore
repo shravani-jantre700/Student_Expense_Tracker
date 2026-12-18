@@ -1,16 +1,13 @@
-Object files
-
+# Object files and dependency files
 *.o
+*.d
 
-Compiled application
-
+# Compiled application
 expense_tracker
 
-Google Test executable
-
+# Google Test executable
 tests/test_runner
 
-Temporary files
-
+# Temporary files
 *.tmp
 *.log

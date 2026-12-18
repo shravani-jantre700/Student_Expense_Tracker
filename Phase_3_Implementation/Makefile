@@ -1,12 +1,13 @@
 CC = gcc
-CFLAGS = -Wall -Wextra -std=c99 -Iinclude
+CFLAGS = -Wall -Wextra -Wpedantic -std=c99 -Iinclude -MMD -MP
 LDFLAGS = -lm
 
 CXX = g++
-CXXFLAGS = -Wall -Wextra -std=c++17 -Iinclude
+CXXFLAGS = -Wall -Wextra -Wpedantic -std=c++17 -Iinclude
 
 SRC = src/main.c src/expense.c src/validation.c src/file_handler.c src/budget_report.c
 OBJ = $(SRC:.c=.o)
+DEP = $(OBJ:.o=.d)
 
 TARGET = expense_tracker
 
@@ -31,4 +32,6 @@ test: $(TEST_SRC) $(TEST_OBJ)
 	./tests/test_runner
 
 clean:
-	rm -f $(OBJ) $(TARGET) tests/test_runner
+	rm -f $(OBJ) $(DEP) $(TARGET) tests/test_runner
+
+-include $(DEP)
